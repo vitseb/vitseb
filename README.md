@@ -1,7 +1,7 @@
 # Vít Šebestýen
 > Robotics, cybersecurity and IT.
 
-I focus on full-stack development and applied security—ranging from web apps and penetration testing concepts to exploring LLM guardrails. When I'm not writing code, I'm usually lifting weights or training kickboxing
+I focus on full-stack development and applied security. Ranging from web apps and penetration testing concepts to exploring LLM guardrails. When I'm not writing code, I'm usually lifting weights or training kickboxing
 
 ## Tech Stack
 - **Frontend:** TypeScript, React, Astro, Tailwind CSS, HTML,CSS
